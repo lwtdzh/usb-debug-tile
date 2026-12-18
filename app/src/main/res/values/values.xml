@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB Debugging Tile</string>
+    <string name="tile_name">USB debugging</string>
+    <string name="grant_needed">Open USB Debugging Tile to grant permission.</string>
+    <color name="launcher_blue">#194CCB</color>
+    <color name="page">#F4F7FC</color>
+    <color name="card">#FFFFFF</color>
+    <color name="code">#EBF0F8</color>
+    <color name="ink">#14233F</color>
+    <color name="muted">#465673</color>
+    <color name="accent">#1847BA</color>
+    <color name="badge">#E3ECFF</color>
+    <color name="line">#D5DFEF</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
